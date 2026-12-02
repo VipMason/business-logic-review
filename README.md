@@ -2,7 +2,15 @@
 
 面向 Codex / Agent 的业务逻辑梳理技能。用页面观察、代码实现和已确认规则核对业务流程、跨端交接、权限边界、状态和统计口径。支持存量梳理、差异排查、流程串讲、规则评审和变更影响评估。
 
-完整梳理默认生成中文业务文档、离线交互流程图与架构自适应测试矩阵（含正常主干与非标准边界/状态守卫/单测用例），写入目标项目的 `docs/业务梳理/`，并在同级 `docs/启动部署/` 生成各端及支撑服务的启动部署说明；下游可无缝衔接同系列 QA 与修复技能形成闭环：
+完整梳理默认生成中文业务文档、离线交互流程图与架构自适应测试矩阵（含正常主干与非标准边界/状态守卫/单测用例），写入目标项目的 `business-docs/业务梳理/`，并在同级 `business-docs/启动部署/` 生成各端及支撑服务的启动部署说明；下游可无缝衔接同系列 QA 与修复技能，统一归档到目标项目根目录 `business-docs/` 下：
+
+```text
+{project-root}/business-docs/
+├── 业务梳理/   # business-logic-review：{topic}业务梳理.md、{topic}逻辑流程图.html、{topic}测试矩阵.md
+├── 启动部署/   # business-logic-review：{topic}启动与部署.md
+├── 测试底稿/   # business-logic-qa：{module}-测试底稿.md
+└── 修复记录/   # business-logic-fix：{topic}-修复记录.md
+```
 
 - [`business-logic-review`](https://github.com/VipMason/business-logic-review)：业务梳理 + 离线流程图 + 启动部署说明 + `{topic}测试矩阵.md`
 - [`business-logic-qa`](https://github.com/VipMason/business-logic-qa)：消费测试矩阵或独立扫描，按环境护栏执行 UI + Unit/API 双轨测试，输出 7 列测试底稿并精准回写梳理结果
@@ -47,6 +55,7 @@ python scripts/build_flowchart.py verify --html flow.html --markdown review.md -
 
 ## 版本记录
 
+- **v0.2.1** · 默认产物目录统一调整为 `{project-root}/business-docs/` 下按子文件夹分放：`业务梳理/`、`启动部署/`。
 - **v0.2.0** · 新增架构自适应 `{topic}测试矩阵.md` 交付契约（8 大标准与非标准场景维度、`P0/P1/P2` 分级、`[UI]/[API]/[Unit]/[Job]` 分层）、`S/R/Q/T` 追踪编号，以及与 [`business-logic-qa`](https://github.com/VipMason/business-logic-qa) / [`business-logic-fix`](https://github.com/VipMason/business-logic-fix) 的精准回写与复测闭环。
 - **v0.1.1** · 启动部署说明新增当前环境就绪判定、首个阻塞点和从基础服务到前端的联通验收。
 - **v0.1.0** · 新增项目端构成核对及各端启动部署文档，同步完整业务串讲模板、离线流程图校验和示例。

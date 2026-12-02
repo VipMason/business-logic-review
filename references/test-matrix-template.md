@@ -23,7 +23,7 @@ At the top of `{topic}测试矩阵.md`, include a brief **架构适配声明** b
 Organize `{topic}测试矩阵.md` with:
 
 1. **Header & Coverage Summary Block**:
-   - Reference `{topic}业务梳理.md`, `{topic}逻辑流程图.html`, and `docs/启动部署/{topic}启动与部署.md` (when present)
+   - Reference `{topic}业务梳理.md`, `{topic}逻辑流程图.html`, and `business-docs/启动部署/{topic}启动与部署.md` (when present)
    - Summarize architecture profile (`技术栈 / 实际端形态 / 现有单测套件`)
    - Live execution counter table (updated surgically by `business-logic-qa` after each module run):
      `优先级 | 总用例数 | 已通过 | 不通过 | 阻塞 | 跳过(含线上只读保护) | 待测`
@@ -50,7 +50,7 @@ Organize `{topic}测试矩阵.md` with:
   - `local/staging` (writes using synthetic/canary test subjects with cleanup)
   - `local` (destructive/isolated checks: empty-DB init, fault injection, cascade delete, isolated unit/integration scripts)
 - **`执行状态`**: Initialized as `待测`. Updated by QA runs to `通过`、`不通过`、`阻塞` or `跳过(原因)`.
-- **`关联缺陷`**: Initialized as `—`. Linked to the QA draft file & row number once failed (e.g., `[qa-test-draft.md #21](./qa-test-draft.md)` or `#21`).
+- **`关联缺陷`**: Initialized as `—`. Linked to the QA draft file & row number once failed (e.g., `[qa-test-draft.md #21](../测试底稿/qa-test-draft.md)` or `#21`).
 
 ---
 

@@ -1,6 +1,6 @@
 # Project Startup and Deployment Guide
 
-For a complete project review, write `{topic}启动与部署.md` in `{project-root}/docs/启动部署/`, alongside `docs/业务梳理/`. Use Simplified Chinese. Reuse the frontend inventory, application names, evidence scope, and project version from the business review. For a requested partial scope, document the requested applications and their startup dependencies.
+For a complete project review, write `{topic}启动与部署.md` in `{project-root}/business-docs/启动部署/`, alongside `business-docs/业务梳理/`. Use Simplified Chinese. Reuse the frontend inventory, application names, evidence scope, and project version from the business review. For a requested partial scope, document the requested applications and their startup dependencies.
 
 ## Evidence
 

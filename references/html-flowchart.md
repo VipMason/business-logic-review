@@ -4,14 +4,14 @@ Deliver the HTML artifact as an offline, single-file **stage-and-lane interactiv
 
 ## Workflow
 
-1. Author a UTF-8 JSON file (pipe via `--input -` or use a temporary file if you only want the `.md` and `.html` deliverable pair inside `docs/业务梳理/`).
+1. Author a UTF-8 JSON file (pipe via `--input -` or use a temporary file if you only want the `.md` and `.html` deliverable pair inside `business-docs/业务梳理/`).
 2. Run the build script from the installed skill directory, or pass its absolute path from the target project. The examples use Bash and a placeholder for the actual installed skill directory. The script injects the JSON, sets `<title>`, and verifies the offline template and Markdown alignment.
 
 ```bash
 python "{skill-dir}/scripts/build_flowchart.py" build \
   --input path/to/flowchart.json \
-  --output "{project-root}/docs/业务梳理/{topic}逻辑流程图.html" \
-  --markdown "{project-root}/docs/业务梳理/{topic}业务梳理.md"
+  --output "{project-root}/business-docs/业务梳理/{topic}逻辑流程图.html" \
+  --markdown "{project-root}/business-docs/业务梳理/{topic}业务梳理.md"
 ```
 
 3. **Fallback when Python is unavailable:** Copy `assets/flowchart-template.html` directly and replace only `<title>` and the JSON inside `<script id="flowchart-data" type="application/json">`. Preserve all markup, CSS, and interaction logic; escape `<` as `\u003c` inside JSON strings and keep `textContent`-only rendering.

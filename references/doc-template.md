@@ -2,7 +2,7 @@
 
 Produce the Markdown deliverable named in [SKILL.md](../SKILL.md). Write in Simplified Chinese for engineers, testers, product staff, and presenters. Cover the in-scope flow and relevant branches. Preserve verified menu names, and label unverified ones in Chinese.
 
-Use these Chinese section names for complete Markdown deliverables. The numbered prefixes shown here are optional. For a complete project, set `checks.fullDocument: true` in the paired flowchart data to enable reminders about the narrative and recap headings.
+Use these Chinese section names for complete Markdown deliverables. The numbered prefixes shown here are optional. For a complete project, set `checks.fullDocument: true` in the paired flowchart data to enable reminders about the narrative and recap headings. Keep `S01..Sn` step IDs, `R01..Rn` rule IDs, and `Q01..Qn` question IDs stable so [test-matrix-template.md](test-matrix-template.md) and downstream `business-logic-qa` surgical write-backs trace cleanly.
 
 ## 1. 范围、角色与核心对象
 
